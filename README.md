@@ -11,6 +11,7 @@ El **[manual completo en PDF](Manual_Contador_YouTube.pdf)** incluye planos con 
 ## Qué necesitas
 
 - Un PC con Windows 10 u 11, encendido mientras uses el contador
+- **Python 3** instalado en el PC: es gratis y el programa no funciona sin él ([descargar](https://www.python.org/downloads/))
 - Un canal de YouTube y su cuenta de Google
 - Los componentes de la lista y acceso a una cortadora láser (el contador también funciona sin la caja)
 
@@ -100,7 +101,7 @@ Los SVG ya compensan los 0,15 mm que quita el láser. Los DXF no: si los usas, a
 
 ### PC
 
-1. Instala [Python 3](https://www.python.org/downloads/).
+1. Instala [Python 3](https://www.python.org/downloads/). Es imprescindible. En el instalador, marca **Add python.exe to PATH**.
 2. En `3_Programas/PC`, abre `Instalar.bat`.
 3. Desde esa carpeta, prueba la pantalla con datos inventados: `py contador_youtube.py --demo`
 
